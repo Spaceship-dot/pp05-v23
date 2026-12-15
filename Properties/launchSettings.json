@@ -1,0 +1,12 @@
+{
+  "profiles": {
+    "ProductionLab": {
+      "commandName": "Project",
+      "launchBrowser": true,
+      "environmentVariables": {
+        "ASPNETCORE_ENVIRONMENT": "Development"
+      },
+      "applicationUrl": "https://localhost:51748;http://localhost:51749"
+    }
+  }
+}
